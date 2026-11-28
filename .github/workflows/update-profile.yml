@@ -1,0 +1,37 @@
+name: Update Profile Assets
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh live GitHub SVGs (dark & light)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_live_assets.py
+      - name: Commit updated assets if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions-dark.svg assets/contributions-light.svg \
+                  assets/stats-dark.svg assets/stats-light.svg \
+                  assets/now-building-dark.svg assets/now-building-light.svg \
+                  assets/releases-dark.svg assets/releases-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh live profile metrics and release notes"
+            git push
+          fi

@@ -10,45 +10,104 @@ CARDS_DIR = ASSETS / "cards"
 
 
 def render_banner(t: dict) -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Raghaw Shukla — Software Engineer">
+    is_dark = t["bg"] == "#08080a"
+    bezel_hi = "#3a3a42" if is_dark else "#d1d1d6"
+    bezel_lo = "#18181c" if is_dark else "#e5e5ea"
+    glass_fill = "#121216" if is_dark else "#ffffff"
+    lens_core = "#050507" if is_dark else "#1c1c1e"
+    lens_ring = "#2c2c34" if is_dark else "#d1d1d6"
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Raghaw Shukla — AI Systems, Computer Vision &amp; Native Software">
   <defs>
-    <linearGradient id="stage" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="stageBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{t['bg']}"/>
-      <stop offset="100%" stop-color="{t['surface']}"/>
+      <stop offset="60%" stop-color="{t['surface']}"/>
+      <stop offset="100%" stop-color="{t['bg']}"/>
     </linearGradient>
-    <radialGradient id="topKey" cx="50%" cy="-10%" r="85%">
-      <stop offset="0%" stop-color="{t['rim']}" stop-opacity="0.11"/>
-      <stop offset="55%" stop-color="{t['rim']}" stop-opacity="0.02"/>
+    <radialGradient id="studioSpot" cx="76%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="{t['accent']}" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="{t['rim']}" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="{t['bg']}" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cinemaRed" cx="50%" cy="115%" r="55%">
-      <stop offset="0%" stop-color="{t['accent']}" stop-opacity="0.14"/>
+    <radialGradient id="topSheen" cx="28%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="{t['rim']}" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="{t['bg']}" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="titleMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="metalName" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="{t['text_primary']}"/>
       <stop offset="100%" stop-color="{t['text_secondary']}"/>
     </linearGradient>
-    <linearGradient id="rimArc" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="{t['rim']}" stop-opacity="0"/>
-      <stop offset="50%" stop-color="{t['rim']}" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="{t['rim']}" stop-opacity="0"/>
+    <linearGradient id="titaniumBezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="{bezel_hi}"/>
+      <stop offset="50%" stop-color="{bezel_lo}"/>
+      <stop offset="100%" stop-color="{bezel_hi}"/>
     </linearGradient>
+    <radialGradient id="opticalCoat" cx="38%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="40%" stop-color="{t['accent']}" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="{lens_core}" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{t['accent']}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="{t['accent']}" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="{t['accent']}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="stageClip">
+      <rect width="1200" height="420" rx="24"/>
+    </clipPath>
   </defs>
 
-  <rect width="1200" height="380" rx="24" fill="url(#stage)"/>
-  <rect width="1200" height="380" rx="24" fill="url(#topKey)"/>
-  <rect width="1200" height="380" rx="24" fill="url(#cinemaRed)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="23.25" fill="none" stroke="{t['border']}" stroke-width="1"/>
+  <g clip-path="url(#stageClip)">
+    <rect width="1200" height="420" fill="url(#stageBg)"/>
+    <rect width="1200" height="420" fill="url(#studioSpot)"/>
+    <rect width="1200" height="420" fill="url(#topSheen)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="23.25" fill="none" stroke="{t['border']}" stroke-width="1"/>
 
-  <!-- Subtle titanium horizon arc -->
-  <path d="M120 330 Q600 248 1080 330" fill="none" stroke="url(#rimArc)" stroke-width="1.2"/>
+    <!-- Subtle editorial top bar -->
+    <text x="64" y="56" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="12" font-weight="600" letter-spacing="2.4">PYRAGHAW · KOLKATA, INDIA</text>
+    <line x1="64" y1="76" x2="640" y2="76" stroke="{t['divider']}"/>
 
-  <!-- Pure centered Apple Keynote typography -->
-  <text x="600" y="96" text-anchor="middle" fill="{t['accent']}" font-family="{FONT_TEXT}" font-size="12" font-weight="600" letter-spacing="3">PYRAGHAW · KOLKATA</text>
-  <text x="600" y="182" text-anchor="middle" fill="url(#titleMetal)" font-family="{FONT_DISPLAY}" font-size="78" font-weight="700" letter-spacing="-2.6">Raghaw Shukla</text>
-  <text x="600" y="232" text-anchor="middle" fill="{t['text_secondary']}" font-family="{FONT_TEXT}" font-size="22" font-weight="400" letter-spacing="-0.2">AI Systems, Computer Vision &amp; Native Software.</text>
-  <text x="600" y="274" text-anchor="middle" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="15">Python  ·  Swift  ·  TypeScript</text>
+    <!-- Left monumental editorial typography -->
+    <text x="64" y="168" fill="url(#metalName)" font-family="{FONT_DISPLAY}" font-size="74" font-weight="700" letter-spacing="-2.8">Raghaw</text>
+    <text x="64" y="238" fill="url(#metalName)" font-family="{FONT_DISPLAY}" font-size="74" font-weight="700" letter-spacing="-2.8">Shukla<tspan fill="{t['accent']}">.</tspan></text>
+
+    <text x="66" y="286" fill="{t['text_secondary']}" font-family="{FONT_TEXT}" font-size="18.5" font-weight="400">Architecting on-device AI, computer vision,</text>
+    <text x="66" y="312" fill="{t['text_secondary']}" font-family="{FONT_TEXT}" font-size="18.5" font-weight="400">and native software engineered for speed.</text>
+
+    <!-- Bottom clean discipline strip -->
+    <line x1="64" y1="348" x2="640" y2="348" stroke="url(#sweep)" stroke-opacity="0.5"/>
+    <text x="64" y="378" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="12.5" font-weight="600" letter-spacing="1.4">PYTHON   ·   SWIFT   ·   TYPESCRIPT   ·   APPLE VISION   ·   LOCAL LLMS</text>
+
+    <!-- Right Apple Pro Hardware & Optical Lens Studio Visual -->
+    <g transform="translate(716, 48)">
+      <!-- Brushed Titanium Outer Chassis -->
+      <rect x="0" y="0" width="420" height="324" rx="28" fill="{glass_fill}" stroke="url(#titaniumBezel)" stroke-width="2"/>
+      <rect x="12" y="12" width="396" height="300" rx="20" fill="{t['bg']}" stroke="{t['divider']}" stroke-width="1"/>
+
+      <!-- Precision optical lens array -->
+      <g transform="translate(210, 146)">
+        <circle r="106" fill="{t['surface']}" stroke="url(#titaniumBezel)" stroke-width="2.5"/>
+        <circle r="90" fill="{lens_core}" stroke="{lens_ring}" stroke-width="1.5"/>
+        <circle r="72" fill="none" stroke="{t['text_muted']}" stroke-width="1" stroke-dasharray="2 6" opacity="0.55">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="45s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="54" fill="url(#opticalCoat)" stroke="{t['border']}" stroke-width="1.5"/>
+        <!-- Precision aperture blades -->
+        <g stroke="{t['text_secondary']}" stroke-width="1" opacity="0.35">
+          <line x1="-38" y1="-18" x2="20" y2="-46"/>
+          <line x1="18" y1="-46" x2="46" y2="10"/>
+          <line x1="46" y1="10" x2="12" y2="46"/>
+          <line x1="12" y1="46" x2="-42" y2="24"/>
+          <line x1="-42" y1="24" x2="-38" y2="-18"/>
+        </g>
+        <circle r="18" fill="{lens_core}" stroke="{t['accent']}" stroke-width="1.5" stroke-opacity="0.8"/>
+        <circle cx="-6" cy="-6" r="4" fill="#ffffff" opacity="0.65"/>
+      </g>
+
+      <!-- Subtle hardware engraved label -->
+      <text x="210" y="284" text-anchor="middle" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="10.5" font-weight="600" letter-spacing="2.4">EDGE COMPUTE · LOCAL FIRST</text>
+    </g>
+  </g>
 </svg>
 """
 

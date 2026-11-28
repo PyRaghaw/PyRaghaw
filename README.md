@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img src="./assets/banner-dark.svg" alt="Raghaw Shukla — AI Systems, Computer Vision &amp; Native Software" width="100%" />
+  <img src="./assets/banner-dark.svg" alt="Raghaw Shukla — On-device AI, Computer Vision &amp; Native Software" width="100%" />
 </picture>
 
 <br/><br/>
@@ -13,6 +13,8 @@
 <a href="https://linkedin.com/in/raghaw-shukla-a49727326"><b>LinkedIn</b></a>
 &nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:sraghaw911@gmail.com"><b>sraghaw911@gmail.com</b></a>
+&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/PyRaghaw?tab=repositories"><b>Repositories</b></a>
 
 </div>
 

@@ -3,25 +3,24 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img src="./assets/banner-dark.svg" alt="Raghaw Shukla — I craft what others only talk about" width="100%" />
+  <img src="./assets/banner-dark.svg" alt="Raghaw Shukla — Software Engineer" width="100%" />
 </picture>
 
 <br/><br/>
 
-<a href="https://raghawshukla.xyz"><b>PORTFOLIO</b></a>
+<a href="https://raghawshukla.xyz"><b>Portfolio</b></a>
 &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com/in/raghaw-shukla-a49727326"><b>LINKEDIN</b></a>
+<a href="https://linkedin.com/in/raghaw-shukla-a49727326"><b>LinkedIn</b></a>
 &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="mailto:sraghaw911@gmail.com"><b>SRAGHAW911@GMAIL.COM</b></a>
+<a href="mailto:sraghaw911@gmail.com"><b>Email</b></a>
 &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/PyRaghaw"><b>GITHUB</b></a>
+<a href="https://github.com/PyRaghaw"><b>GitHub</b></a>
 
 </div>
 
 <br/>
 
-> *"If your core product relies on 15 paid APIs, you're managing subscriptions, not engineering solutions."*  
-> I reject the wrapper culture — merging **deep learning**, **edge computer vision**, and **full-stack systems** into software that runs fast, private, and self-sufficient.
+Building practical software across **Python**, **Swift**, and **TypeScript** — mostly focused on on-device computer vision, local AI workflows, and macOS automation.
 
 <br/>
 
@@ -47,7 +46,7 @@
 
 <br/>
 
-## `02` · Now Building
+## Now Building
 
 <div align="center">
 
@@ -55,7 +54,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/now-building-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/now-building-light.svg" />
-    <img src="./assets/now-building-dark.svg" alt="Now Building — Latest Active Project" width="100%" />
+    <img src="./assets/now-building-dark.svg" alt="Now Building" width="100%" />
   </picture>
 </a>
 
@@ -63,7 +62,7 @@
 
 <br/>
 
-## `03` · Selected Systems
+## Selected Projects
 
 <div align="center">
 
@@ -134,14 +133,14 @@
 
 <br/>
 
-## `04` · Release Log &amp; Stack
+## Recent Activity & Stack
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/releases-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/releases-light.svg" />
-  <img src="./assets/releases-dark.svg" alt="Recent Releases and Pushes" width="100%" />
+  <img src="./assets/releases-dark.svg" alt="Recent Pushes" width="100%" />
 </picture>
 
 <br/><br/>
@@ -149,19 +148,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/system-profile-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/system-profile-light.svg" />
-  <img src="./assets/system-profile-dark.svg" alt="Technical Capabilities" width="100%" />
+  <img src="./assets/system-profile-dark.svg" alt="Technical Stack" width="100%" />
 </picture>
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/connect-light.svg" />
-  <img src="./assets/connect-dark.svg" alt="In a world of rented APIs, I build owned logic" width="100%" />
-</picture>
-
-<br/><br/>
-
-<sub>RAGHAW SHUKLA · KOLKATA, INDIA · B.TECH CSE (2024–2028)</sub>
+<sub>Open to engineering collaborations · <a href="mailto:sraghaw911@gmail.com">sraghaw911@gmail.com</a> · <a href="https://raghawshukla.xyz">raghawshukla.xyz</a></sub>
 
 </div>

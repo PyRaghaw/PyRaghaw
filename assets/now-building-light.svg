@@ -1,18 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-label="Now Building">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="172" viewBox="0 0 1200 172" role="img" aria-label="Now Building">
   <defs>
     <linearGradient id="nbBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#faf9f5"/>
-      <stop offset="100%" stop-color="#f1f0ea"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
     </linearGradient>
+    <radialGradient id="nbGlow" cx="90%" cy="20%" r="44%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1200" height="176" rx="12" fill="url(#nbBg)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="174.5" rx="11.25" fill="none" stroke="#d4d3ca" stroke-width="1.2"/>
-  <path d="M9 14H19 M14 9V19" stroke="#7a8275" stroke-width="1" opacity="0.7"/><path d="M1181 14H1191 M1186 9V19" stroke="#7a8275" stroke-width="1" opacity="0.7"/><path d="M9 162H19 M14 157V167" stroke="#7a8275" stroke-width="1" opacity="0.7"/><path d="M1181 162H1191 M1186 157V167" stroke="#7a8275" stroke-width="1" opacity="0.7"/>
-  <circle cx="44" cy="40" r="3.5" fill="#16a34a"/>
-  <text x="58" y="44" fill="#4d5e46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6">[ NOW_BUILDING // ACTIVE_SHIPMENT ]</text>
-  <text x="1156" y="44" text-anchor="end" fill="#6e756a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">TypeScript · 2026-09-11</text>
-  <text x="42" y="96" fill="#141412" font-family="Didot, 'Bodoni MT', 'Times New Roman', Georgia, serif" font-size="38">rag_system</text>
-  <text x="42" y="124" fill="#4a4f46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">feat: configure 1-click full-stack Vercel deployment with serverless FastAPI and cl…</text>
-  <text x="42" y="148" fill="#6e756a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">HEAD: feat: configure 1-click full-stack Vercel deployment with serverless FastAPI…</text>
-  <text x="1156" y="148" text-anchor="end" fill="#4d5e46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">INSPECT ↗</text>
+  <rect width="1200" height="172" rx="14" fill="url(#nbBg)"/>
+  <rect width="1200" height="172" rx="14" fill="url(#nbGlow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="170.5" rx="13.25" fill="none" stroke="#d0d7de" stroke-width="1.2"/>
+  <circle cx="40" cy="38" r="4" fill="#10b981"/>
+  <text x="54" y="42" fill="#4f46e5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.3">NOW BUILDING</text>
+  <text x="1160" y="42" text-anchor="end" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">TypeScript · 2026-09-11</text>
+  <text x="40" y="88" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6">rag_system</text>
+  <text x="40" y="118" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">feat: configure 1-click full-stack Vercel deployment with serverless FastAPI and cloud Po…</text>
+  <text x="40" y="144" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Latest: feat: configure 1-click full-stack Vercel deployment with serverless FastAPI an…</text>
+  <text x="1160" y="144" text-anchor="end" fill="#0d9488" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Open repository ↗</text>
 </svg>

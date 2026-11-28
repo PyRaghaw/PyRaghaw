@@ -1,28 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="214" viewBox="0 0 560 214" role="img" aria-label="GestureOS">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="202" viewBox="0 0 560 202" role="img" aria-label="GestureOS &amp; Hologram">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#faf9f5"/>
-      <stop offset="100%" stop-color="#f1f0ea"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
     </linearGradient>
+    <radialGradient id="gl" cx="92%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <rect width="560" height="214" rx="12" fill="url(#bg)"/>
-  <rect x="0.75" y="0.75" width="558.5" height="212.5" rx="11.25" fill="none" stroke="#d4d3ca" stroke-width="1.2"/>
-  <path d="M7 12H17 M12 7V17" stroke="#7a8275" stroke-width="1" opacity="0.7"/><path d="M543 12H553 M548 7V17" stroke="#7a8275" stroke-width="1" opacity="0.7"/><path d="M7 202H17 M12 197V207" stroke="#7a8275" stroke-width="1" opacity="0.7"/><path d="M543 202H553 M548 197V207" stroke="#7a8275" stroke-width="1" opacity="0.7"/>
+  <rect width="560" height="202" rx="14" fill="url(#bg)"/>
+  <rect width="560" height="202" rx="14" fill="url(#gl)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="200.5" rx="13.25" fill="none" stroke="#d0d7de" stroke-width="1.2"/>
 
-  <text x="32" y="38" fill="#4d5e46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.4">[ 03 // SPATIAL_VISION ]</text>
-
-  <!-- Minimal geometric glyph badge -->
-  <g transform="translate(492, 22)">
-    <rect width="40" height="40" rx="8" fill="#e8e7df" stroke="#d4d3ca"/>
-    <path d="M20 7 V33 M7 20 H33 M11 11 L29 29 M29 11 L11 29" fill="none" stroke="#141412" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(28, 24)">
+    <rect width="40" height="40" rx="10" fill="#eef2f6" stroke="#d0d7de"/>
+    <path d="M20 7 V33 M7 20 H33 M11 11 L29 29 M29 11 L11 29" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <text x="32" y="84" fill="#141412" font-family="Didot, 'Bodoni MT', 'Times New Roman', Georgia, serif" font-size="31" font-weight="400" letter-spacing="0.4">GestureOS</text>
-  <text x="32" y="118" fill="#4a4f46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">Real-time hand landmark tracking turning</text>
-  <text x="32" y="138" fill="#4a4f46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">webcam motion into an air-cursor &amp; hologram.</text>
+  <text x="82" y="40" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">COMPUTER VISION</text>
+  <text x="82" y="64" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">GestureOS &amp; Hologram</text>
+  <text x="530" y="48" text-anchor="end" fill="#6e7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">↗</text>
 
-  <line x1="32" y1="166" x2="528" y2="166" stroke="#e0dfd6"/>
-  <text x="32" y="188" fill="#6e756a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Python · OpenCV · MediaPipe</text>
-  <text x="528" y="188" text-anchor="end" fill="#4d5e46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">INSPECT ↗</text>
+  <text x="28" y="106" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Real-time hand landmark tracking that turns</text>
+  <text x="28" y="128" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">webcam motion into an air cursor &amp; hologram.</text>
+
+  <line x1="28" y1="154" x2="532" y2="154" stroke="#e5e9f0"/>
+  <text x="28" y="178" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Python · OpenCV · MediaPipe</text>
 </svg>

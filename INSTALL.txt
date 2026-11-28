@@ -1,0 +1,9 @@
+RAGHAW OS — README package
+
+1. Extract this folder.
+2. Copy README.md and the entire assets/ folder into the root of:
+   https://github.com/PyRaghaw/PyRaghaw
+3. Keep the folder structure unchanged.
+4. Commit both README.md and assets/.
+
+All seven original project repository links and existing contact links are preserved.

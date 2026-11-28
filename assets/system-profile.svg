@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111B2A"/><stop offset="1" stop-color="#0B111B"/></linearGradient></defs>
+<rect width="1200" height="300" rx="22" fill="#0B1019" stroke="#34465E"/>
+<rect x="24" y="24" width="1152" height="252" rx="15" fill="url(#p)" stroke="#344A65"/>
+<text x="58" y="70" fill="#A9BED8" font-family="SF Mono, Menlo, monospace" font-size="13" letter-spacing="2">SYSTEM PROFILE  /  BUILD ENVIRONMENT</text>
+<g font-family="SF Mono, Menlo, monospace" font-size="14">
+ <text x="60" y="118" fill="#70B6FF">[01] INTELLIGENCE</text><text x="270" y="118" fill="#D7E1ED">Python · PyTorch · TensorFlow · scikit-learn · Hugging Face · LLMs · RAG</text>
+ <path d="M60 137H1135" stroke="#263A52"/>
+ <text x="60" y="169" fill="#70B6FF">[02] PERCEPTION</text><text x="270" y="169" fill="#D7E1ED">OpenCV · YOLO · MediaPipe · Computer Vision</text>
+ <path d="M60 188H1135" stroke="#263A52"/>
+ <text x="60" y="220" fill="#70B6FF">[03] APPLICATIONS</text><text x="270" y="220" fill="#D7E1ED">FastAPI · Flask · React · React Native · Flutter · Node · PostgreSQL</text>
+ <path d="M60 239H1135" stroke="#263A52"/>
+ <text x="60" y="265" fill="#70B6FF">[04] OPERATIONS</text><text x="270" y="265" fill="#D7E1ED">Docker · Git · APIs · Cloud · Automation</text>
+</g>
+
+</svg>

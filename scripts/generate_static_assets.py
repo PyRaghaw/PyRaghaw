@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generates dark & light static studio SVGs (banner, cards, capabilities, footer)."""
+"""Generates dark & light editorial SVGs matching raghawshukla.xyz."""
 
 from pathlib import Path
-from theme import FONT_DISPLAY, FONT_TEXT, THEMES, esc
+from theme import FONT_MONO, FONT_SANS, FONT_SERIF, THEMES, crosshairs, esc
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
@@ -11,193 +11,189 @@ CARDS_DIR = ASSETS / "cards"
 CARDS = [
     {
         "slug": "sentinel",
-        "dot_accent": True,
-        "tag": "MACOS SECURITY",
+        "idx": "01",
+        "tag": "MACOS_SECURITY",
         "title": "Sentinel",
-        "line1": "Locks all displays when you leave your desk,",
-        "line2": "pauses media, and resumes the moment you return.",
+        "line1": "Native multi-display lock on seat departure,",
+        "line2": "auto-media pause/resume & Apple Vision dossiers.",
         "stack": "Swift · Apple Vision · Python · Ollama",
+        "glyph": "M20 8 L32 13 V21 C32 28 26.5 33 20 35 C13.5 33 8 28 8 21 V13 Z",
     },
     {
         "slug": "mailmind",
-        "dot_accent": False,
-        "tag": "LOCAL AI",
+        "idx": "02",
+        "tag": "LOCAL_NLP",
         "title": "MailMind",
-        "line1": "Privacy-first email assistant for triaging,",
-        "line2": "prioritizing, and drafting replies locally.",
+        "line1": "Zero-storage email intelligence for priority",
+        "line2": "scoring, triage & local quick-reply drafting.",
         "stack": "Python · Local NLP · OAuth",
+        "glyph": "M7 12 H33 V29 H7 Z M7 12 L20 22 L33 12",
     },
     {
         "slug": "gestureos",
-        "dot_accent": False,
-        "tag": "COMPUTER VISION",
+        "idx": "03",
+        "tag": "SPATIAL_VISION",
         "title": "GestureOS",
-        "line1": "Real-time hand tracking that turns webcam",
-        "line2": "gestures into an effortless air cursor.",
+        "line1": "Real-time hand landmark tracking turning",
+        "line2": "webcam motion into an air-cursor & hologram.",
         "stack": "Python · OpenCV · MediaPipe",
+        "glyph": "M20 7 V33 M7 20 H33 M11 11 L29 29 M29 11 L11 29",
     },
     {
         "slug": "scholarconnect",
-        "dot_accent": False,
-        "tag": "SEARCH & OCR",
+        "idx": "04",
+        "tag": "OCR_SEARCH",
         "title": "ScholarConnect",
-        "line1": "Reads academic marksheets via OCR to match",
-        "line2": "students with scholarships and study plans.",
+        "line1": "Reads academic marksheets via OCR to map",
+        "line2": "eligibility and build local study roadmaps.",
         "stack": "Flask · Tesseract · OpenCV",
+        "glyph": "M9 10 H31 V30 H9 Z M14 16 H26 M14 21 H22",
     },
     {
         "slug": "ragsystem",
-        "dot_accent": False,
-        "tag": "RETRIEVAL",
+        "idx": "05",
+        "tag": "HYBRID_RAG",
         "title": "RAG System",
-        "line1": "Hybrid dense and sparse retrieval with",
-        "line2": "re-ranking built for messy technical docs.",
+        "line1": "Dense + sparse retrieval pipeline with",
+        "line2": "re-ranking engineered for technical corpora.",
         "stack": "TypeScript · Vector Search · BM25",
+        "glyph": "M10 12 A6 6 0 1 0 22 12 A6 6 0 1 0 10 12 M21 21 L32 32",
     },
     {
         "slug": "dischargebuddy",
-        "dot_accent": True,
-        "tag": "HEALTHCARE",
+        "idx": "06",
+        "tag": "HEALTHCARE_AI",
         "title": "Discharge Buddy",
-        "line1": "Post-discharge companion for patients with",
-        "line2": "prescription parsing and medication tracking.",
+        "line1": "Post-hospital recovery companion with voice",
+        "line2": "guidance, prescription OCR & med schedules.",
         "stack": "TypeScript · Voice · OCR",
+        "glyph": "M20 9 V31 M9 20 H31",
     },
 ]
 
 
 def render_banner(t: dict) -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Raghaw Shukla — Software built with craft and clarity">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Raghaw Shukla — I craft what others only talk about">
   <defs>
-    <linearGradient id="stageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{t['stage_a']}"/>
-      <stop offset="55%" stop-color="{t['stage_b']}"/>
-      <stop offset="100%" stop-color="{t['stage_a']}"/>
+      <stop offset="100%" stop-color="{t['stage_b']}"/>
     </linearGradient>
-    <radialGradient id="topStageLight" cx="50%" cy="0%" r="75%">
-      <stop offset="0%" stop-color="{t['sheen']}" stop-opacity="{t['sheen_op']}"/>
+    <radialGradient id="mist" cx="76%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="{t['accent']}" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="{t['stage_a']}" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="crimsonSubtle" cx="84%" cy="55%" r="36%">
-      <stop offset="0%" stop-color="{t['accent']}" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="{t['stage_a']}" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="headlineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="{t['headline_a']}"/>
-      <stop offset="100%" stop-color="{t['headline_b']}"/>
-    </linearGradient>
-    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="{t['glass_a']}"/>
-      <stop offset="100%" stop-color="{t['glass_b']}"/>
-    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.045"/></feComponentTransfer>
+    </filter>
   </defs>
 
-  <rect width="1200" height="360" rx="24" fill="url(#stageBg)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#topStageLight)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#crimsonSubtle)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="23.25" fill="none" stroke="{t['border']}" stroke-width="1.5"/>
+  <rect width="1200" height="390" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="16" fill="url(#mist)"/>
+  <rect width="1200" height="390" rx="16" filter="url(#grain)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="15.25" fill="none" stroke="{t['border']}" stroke-width="1.2"/>
+  {crosshairs(1200, 390, t['crosshair'], 18)}
 
-  <circle cx="64" cy="54" r="4" fill="{t['accent']}"/>
-  <text x="78" y="58" fill="{t['text_secondary']}" font-family="{FONT_TEXT}" font-size="13" font-weight="500" letter-spacing="0.4">Raghaw Shukla</text>
-  <text x="1136" y="58" text-anchor="end" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="13">Kolkata, India</text>
+  <!-- Top telemetry header -->
+  <text x="56" y="54" fill="{t['text_muted']}" font-family="{FONT_MONO}" font-size="11.5" letter-spacing="2">[ RAGHAW_SHUKLA // PYRAGHAW ]</text>
+  <circle cx="932" cy="50" r="4" fill="{t['pulse']}">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="944" y="54" fill="{t['text_muted']}" font-family="{FONT_MONO}" font-size="11.5" letter-spacing="1.4">LOCAL_LOGIC: ENABLED · 12-18ms</text>
+  <line x1="56" y1="74" x2="1144" y2="74" stroke="{t['divider']}"/>
 
-  <text x="64" y="152" fill="url(#headlineGrad)" font-family="{FONT_DISPLAY}" font-size="64" font-weight="700" letter-spacing="-2.2">Software built with</text>
-  <text x="64" y="218" fill="url(#headlineGrad)" font-family="{FONT_DISPLAY}" font-size="64" font-weight="700" letter-spacing="-2.2">craft &amp; clarity.</text>
-  <text x="66" y="264" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="19">AI products, computer vision &amp; full-stack systems — from idea to production.</text>
+  <!-- Editorial Serif Hero -->
+  <text x="56" y="182" fill="{t['text_primary']}" font-family="{FONT_SERIF}" font-size="92" font-weight="400" letter-spacing="1">I CRAFT</text>
+  <text x="60" y="222" fill="{t['accent']}" font-family="{FONT_MONO}" font-size="18" font-weight="500" letter-spacing="4.5">WHAT OTHERS ONLY TALK ABOUT.</text>
 
-  <g transform="translate(64, 296)" font-family="{FONT_TEXT}" font-size="12" font-weight="500">
-    <rect x="0" y="0" width="76" height="28" rx="14" fill="{t['pill_bg']}" stroke="{t['border']}"/>
-    <text x="38" y="18" text-anchor="middle" fill="{t['text_secondary']}">Python</text>
-    <rect x="86" y="0" width="66" height="28" rx="14" fill="{t['pill_bg']}" stroke="{t['border']}"/>
-    <text x="119" y="18" text-anchor="middle" fill="{t['text_secondary']}">Swift</text>
-    <rect x="162" y="0" width="96" height="28" rx="14" fill="{t['pill_bg']}" stroke="{t['border']}"/>
-    <text x="210" y="18" text-anchor="middle" fill="{t['text_secondary']}">TypeScript</text>
-    <rect x="268" y="0" width="128" height="28" rx="14" fill="{t['pill_bg']}" stroke="{t['border']}"/>
-    <text x="332" y="18" text-anchor="middle" fill="{t['text_secondary']}">Computer Vision</text>
-    <rect x="406" y="0" width="106" height="28" rx="14" fill="{t['pill_bg']}" stroke="{t['border']}"/>
-    <text x="459" y="18" text-anchor="middle" fill="{t['text_secondary']}">Applied AI</text>
-  </g>
+  <text x="60" y="272" fill="{t['text_secondary']}" font-family="{FONT_MONO}" font-size="13.5">I build what others 'Prompt'. No wrappers. No shortcuts. Pure owned logic.</text>
+  <text x="60" y="296" fill="{t['text_muted']}" font-family="{FONT_MONO}" font-size="12.5">&gt; B.Tech CSE · Academy of Technology · Kolkata, WB</text>
 
-  <g transform="translate(835, 88)">
-    <rect x="34" y="0" width="268" height="178" rx="18" fill="{t['glass_back']}" stroke="{t['border']}"/>
-    <rect x="16" y="18" width="268" height="178" rx="18" fill="{t['glass_mid']}" stroke="{t['border']}"/>
-    <rect x="0" y="36" width="268" height="178" rx="18" fill="url(#glassCard)" stroke="{t['glass_border']}" stroke-width="1.2"/>
+  <!-- Bottom architectural rule -->
+  <line x1="56" y1="330" x2="780" y2="330" stroke="{t['divider']}"/>
+  <text x="56" y="356" fill="{t['text_muted']}" font-family="{FONT_MONO}" font-size="11" letter-spacing="1.8">PYTHON · ML · COMPUTER VISION · SWIFT · FULL-STACK SYSTEMS</text>
 
-    <circle cx="22" cy="58" r="4" fill="{t['text_muted']}"/>
-    <circle cx="36" cy="58" r="4" fill="{t['text_muted']}"/>
-    <circle cx="50" cy="58" r="4" fill="{t['text_muted']}"/>
-
-    <rect x="22" y="84" width="44" height="3" rx="1.5" fill="{t['accent']}"/>
-    <text x="22" y="114" fill="{t['text_primary']}" font-family="{FONT_DISPLAY}" font-size="22" font-weight="600">@PyRaghaw</text>
-    <text x="22" y="138" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="13">20+ repositories shipped</text>
-
-    <line x1="22" y1="162" x2="246" y2="162" stroke="{t['divider']}"/>
-    <text x="22" y="186" fill="{t['text_secondary']}" font-family="{FONT_TEXT}" font-size="12">AI · Vision · macOS · Web</text>
+  <!-- Right Geometric Astrolabe / Viewfinder Emblem -->
+  <g transform="translate(970, 212)" stroke="{t['crosshair']}" fill="none">
+    <rect x="-112" y="-112" width="224" height="224" stroke="{t['divider']}" stroke-width="1"/>
+    <circle r="88" stroke-width="1" stroke-dasharray="2 6" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="62" stroke="{t['accent']}" stroke-width="1.2" stroke-dasharray="90 30" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <polygon points="0,-42 36,22 -36,22" stroke="{t['text_primary']}" stroke-width="1.2" opacity="0.85"/>
+    <circle r="3.5" fill="{t['text_primary']}" stroke="none"/>
+    <line x1="-112" y1="0" x2="-74" y2="0" stroke="{t['divider']}"/>
+    <line x1="74" y1="0" x2="112" y2="0" stroke="{t['divider']}"/>
+    <text y="132" text-anchor="middle" fill="{t['text_muted']}" stroke="none" font-family="{FONT_MONO}" font-size="10" letter-spacing="2">OWNED_LOGIC_ENGINE</text>
   </g>
 </svg>
 """
 
 
 def render_card(c: dict, t: dict) -> str:
-    dot = t["accent"] if c["dot_accent"] else t["text_primary"]
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="560" height="204" viewBox="0 0 560 204" role="img" aria-label="{esc(c['title'])}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="560" height="214" viewBox="0 0 560 214" role="img" aria-label="{esc(c['title'])}">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{t['card_a']}"/>
       <stop offset="100%" stop-color="{t['card_b']}"/>
     </linearGradient>
-    <radialGradient id="sheen" cx="15%" cy="0%" r="75%">
-      <stop offset="0%" stop-color="{t['sheen']}" stop-opacity="{t['sheen_op']}"/>
-      <stop offset="100%" stop-color="{t['card_a']}" stop-opacity="0"/>
-    </radialGradient>
   </defs>
 
-  <rect width="560" height="204" rx="18" fill="url(#bg)"/>
-  <rect width="560" height="204" rx="18" fill="url(#sheen)"/>
-  <rect x="0.75" y="0.75" width="558.5" height="202.5" rx="17.25" fill="none" stroke="{t['border']}" stroke-width="1.2"/>
+  <rect width="560" height="214" rx="12" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="212.5" rx="11.25" fill="none" stroke="{t['border']}" stroke-width="1.2"/>
+  {crosshairs(560, 214, t['crosshair'], 12)}
 
-  <circle cx="34" cy="34" r="3.5" fill="{dot}"/>
-  <text x="46" y="38" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="11.5" font-weight="600" letter-spacing="1.2">{esc(c['tag'])}</text>
-  <text x="526" y="39" text-anchor="end" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="16">↗</text>
+  <text x="32" y="38" fill="{t['accent']}" font-family="{FONT_MONO}" font-size="11" font-weight="500" letter-spacing="1.4">[ {c['idx']} // {esc(c['tag'])} ]</text>
 
-  <text x="32" y="78" fill="{t['text_primary']}" font-family="{FONT_DISPLAY}" font-size="26" font-weight="700" letter-spacing="-0.6">{esc(c['title'])}</text>
-  <text x="32" y="110" fill="{t['text_secondary']}" font-family="{FONT_TEXT}" font-size="14.5">{esc(c['line1'])}</text>
-  <text x="32" y="132" fill="{t['text_secondary']}" font-family="{FONT_TEXT}" font-size="14.5">{esc(c['line2'])}</text>
+  <!-- Minimal geometric glyph badge -->
+  <g transform="translate(492, 22)">
+    <rect width="40" height="40" rx="8" fill="{t['pill_bg']}" stroke="{t['border']}"/>
+    <path d="{c['glyph']}" fill="none" stroke="{t['text_primary']}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 
-  <line x1="32" y1="158" x2="528" y2="158" stroke="{t['divider']}"/>
-  <text x="32" y="180" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="12.5" font-weight="500">{esc(c['stack'])}</text>
+  <text x="32" y="84" fill="{t['text_primary']}" font-family="{FONT_SERIF}" font-size="31" font-weight="400" letter-spacing="0.4">{esc(c['title'])}</text>
+  <text x="32" y="118" fill="{t['text_secondary']}" font-family="{FONT_MONO}" font-size="12.5">{esc(c['line1'])}</text>
+  <text x="32" y="138" fill="{t['text_secondary']}" font-family="{FONT_MONO}" font-size="12.5">{esc(c['line2'])}</text>
+
+  <line x1="32" y1="166" x2="528" y2="166" stroke="{t['divider']}"/>
+  <text x="32" y="188" fill="{t['text_muted']}" font-family="{FONT_MONO}" font-size="11.5">{esc(c['stack'])}</text>
+  <text x="528" y="188" text-anchor="end" fill="{t['accent']}" font-family="{FONT_MONO}" font-size="12">INSPECT ↗</text>
 </svg>
 """
 
 
 def render_system_profile(t: dict) -> str:
     cols = [
-        ("INTELLIGENCE", "Applied AI & LLMs", "Python · PyTorch · Ollama", "RAG · Hugging Face · OCR", "Local & Cloud Inference", 48),
-        ("PERCEPTION", "Computer Vision", "Apple Vision · OpenCV", "MediaPipe · YOLOv8", "Real-Time Tracking", 346),
-        ("SYSTEMS", "Backend & Native", "FastAPI · Flask · Swift", "Node · TypeScript · SQL", "macOS Daemons & APIs", 630),
-        ("PRODUCT", "Web & Mobile", "React · Next.js · Tailwind", "Flutter · React Native", "Docker · CI/CD · Git", 926),
+        ("01", "INTELLIGENCE", "Applied AI & LLMs", "Python · PyTorch · Ollama", "RAG · Hugging Face · OCR", 44),
+        ("02", "PERCEPTION", "Computer Vision", "Apple Vision · OpenCV", "MediaPipe · YOLOv8", 336),
+        ("03", "ARCHITECTURE", "Systems & Backend", "FastAPI · Flask · Swift", "TypeScript · SQL · Daemons", 628),
+        ("04", "EXECUTION", "Product & Ops", "React · Next.js · Flutter", "Docker · CI/CD · Git", 920),
     ]
     groups = []
-    for k, title, l1, l2, l3, x in cols:
+    for idx, k, title, l1, l2, x in cols:
         groups.append(
-            f'<g transform="translate({x}, 44)">'
-            f'<text x="0" y="16" fill="{t["text_muted"]}" font-family="{FONT_TEXT}" font-size="12" font-weight="600" letter-spacing="1.2">{esc(k)}</text>'
-            f'<text x="0" y="54" fill="{t["text_primary"]}" font-family="{FONT_DISPLAY}" font-size="22" font-weight="600">{esc(title)}</text>'
-            f'<text x="0" y="92" fill="{t["text_secondary"]}" font-family="{FONT_TEXT}" font-size="14">{esc(l1)}</text>'
-            f'<text x="0" y="118" fill="{t["text_secondary"]}" font-family="{FONT_TEXT}" font-size="14">{esc(l2)}</text>'
-            f'<text x="0" y="144" fill="{t["text_muted"]}" font-family="{FONT_TEXT}" font-size="14">{esc(l3)}</text>'
+            f'<g transform="translate({x}, 40)">'
+            f'<text x="0" y="16" fill="{t["accent"]}" font-family="{FONT_MONO}" font-size="11" letter-spacing="1.4">[ {idx} // {esc(k)} ]</text>'
+            f'<text x="0" y="54" fill="{t["text_primary"]}" font-family="{FONT_SERIF}" font-size="25">{esc(title)}</text>'
+            f'<text x="0" y="92" fill="{t["text_secondary"]}" font-family="{FONT_MONO}" font-size="12.5">{esc(l1)}</text>'
+            f'<text x="0" y="116" fill="{t["text_muted"]}" font-family="{FONT_MONO}" font-size="12.5">{esc(l2)}</text>'
             f"</g>"
         )
-    divs = "".join(f'<line x1="{dx}" y1="42" x2="{dx}" y2="228" stroke="{t["divider"]}"/>' for dx in (316, 600, 896))
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Technical Capabilities">
+    divs = "".join(f'<line x1="{dx}" y1="38" x2="{dx}" y2="176" stroke="{t["divider"]}"/>' for dx in (308, 600, 892))
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="214" viewBox="0 0 1200 214" role="img" aria-label="Technical Capabilities">
   <defs>
     <linearGradient id="specBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{t['card_a']}"/>
       <stop offset="100%" stop-color="{t['card_b']}"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="270" rx="20" fill="url(#specBg)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="19.25" fill="none" stroke="{t['border']}" stroke-width="1.2"/>
+  <rect width="1200" height="214" rx="12" fill="url(#specBg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="212.5" rx="11.25" fill="none" stroke="{t['border']}" stroke-width="1.2"/>
+  {crosshairs(1200, 214, t['crosshair'], 14)}
   {''.join(groups)}
   {divs}
 </svg>
@@ -205,7 +201,7 @@ def render_system_profile(t: dict) -> str:
 
 
 def render_connect(t: dict) -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" role="img" aria-label="Connect with Raghaw Shukla">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="164" viewBox="0 0 1200 164" role="img" aria-label="Connect with Raghaw Shukla">
   <defs>
     <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="{t['card_b']}"/>
@@ -213,10 +209,12 @@ def render_connect(t: dict) -> str:
       <stop offset="100%" stop-color="{t['card_b']}"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="148" rx="20" fill="url(#cBg)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="146.5" rx="19.25" fill="none" stroke="{t['border']}" stroke-width="1.2"/>
-  <text x="600" y="64" text-anchor="middle" fill="{t['text_primary']}" font-family="{FONT_DISPLAY}" font-size="25" font-weight="600" letter-spacing="-0.4">Have something ambitious in mind?</text>
-  <text x="600" y="96" text-anchor="middle" fill="{t['text_muted']}" font-family="{FONT_TEXT}" font-size="15">Always open to thoughtful engineering work and product collaborations.</text>
+  <rect width="1200" height="164" rx="12" fill="url(#cBg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="162.5" rx="11.25" fill="none" stroke="{t['border']}" stroke-width="1.2"/>
+  {crosshairs(1200, 164, t['crosshair'], 14)}
+  <text x="600" y="64" text-anchor="middle" fill="{t['text_primary']}" font-family="{FONT_SERIF}" font-size="32" letter-spacing="0.6">In a world of rented APIs, I build owned logic.</text>
+  <text x="600" y="102" text-anchor="middle" fill="{t['text_muted']}" font-family="{FONT_MONO}" font-size="12" letter-spacing="2.2">OPEN FOR AMBITIOUS SYSTEMS &amp; RESEARCH COLLABORATIONS</text>
+  <line x1="420" y1="126" x2="780" y2="126" stroke="{t['accent']}" stroke-opacity="0.5"/>
 </svg>
 """
 
@@ -230,7 +228,7 @@ def main():
         (ASSETS / f"connect-{mode}.svg").write_text(render_connect(t))
         for c in CARDS:
             (CARDS_DIR / f"{c['slug']}-{mode}.svg").write_text(render_card(c, t))
-    print("Generated dark + light static studio SVGs.")
+    print("Generated Obsidian-Bone-Moss static SVGs (dark + light).")
 
 
 if __name__ == "__main__":

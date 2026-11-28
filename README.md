@@ -3,31 +3,36 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img src="./assets/banner-dark.svg" alt="Raghaw Shukla — Software built with craft &amp; clarity" width="100%" />
+  <img src="./assets/banner-dark.svg" alt="Raghaw Shukla — I craft what others only talk about" width="100%" />
 </picture>
 
 <br/><br/>
 
-<a href="https://raghawshukla.xyz"><b>Portfolio</b></a>
+<a href="https://raghawshukla.xyz"><b>PORTFOLIO</b></a>
 &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com/in/raghaw-shukla-a49727326"><b>LinkedIn</b></a>
+<a href="https://linkedin.com/in/raghaw-shukla-a49727326"><b>LINKEDIN</b></a>
 &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="mailto:sraghaw911@gmail.com"><b>sraghaw911@gmail.com</b></a>
+<a href="mailto:sraghaw911@gmail.com"><b>SRAGHAW911@GMAIL.COM</b></a>
 &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/PyRaghaw"><b>GitHub</b></a>
+<a href="https://github.com/PyRaghaw"><b>GITHUB</b></a>
 
 </div>
 
 <br/>
 
-## Activity
+> *"If your core product relies on 15 paid APIs, you're managing subscriptions, not engineering solutions."*  
+> I reject the wrapper culture — merging **deep learning**, **edge computer vision**, and **full-stack systems** into software that runs fast, private, and self-sufficient.
+
+<br/>
+
+## `01` · Contribution Telemetry
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg" />
-  <img src="./assets/contributions-dark.svg" alt="Live GitHub Contribution Activity for PyRaghaw" width="100%" />
+  <img src="./assets/contributions-dark.svg" alt="Live GitHub Contribution Telemetry" width="100%" />
 </picture>
 
 <br/><br/>
@@ -42,7 +47,7 @@
 
 <br/>
 
-## Featured Release
+## `02` · Now Building
 
 <div align="center">
 
@@ -58,7 +63,7 @@
 
 <br/>
 
-## Selected Work
+## `03` · Selected Systems
 
 <div align="center">
 
@@ -129,7 +134,7 @@
 
 <br/>
 
-## Recent Releases
+## `04` · Release Log &amp; Stack
 
 <div align="center">
 
@@ -139,34 +144,24 @@
   <img src="./assets/releases-dark.svg" alt="Recent Releases and Pushes" width="100%" />
 </picture>
 
-</div>
-
-<br/>
-
-## Capabilities
-
-<div align="center">
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/system-profile-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/system-profile-light.svg" />
-  <img src="./assets/system-profile-dark.svg" alt="Intelligence, Perception, Systems, Product" width="100%" />
-</picture>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/connect-light.svg" />
-  <img src="./assets/connect-dark.svg" alt="Have something ambitious in mind?" width="100%" />
+  <img src="./assets/system-profile-dark.svg" alt="Technical Capabilities" width="100%" />
 </picture>
 
 <br/><br/>
 
-<sub>Designed in Kolkata, India</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/connect-light.svg" />
+  <img src="./assets/connect-dark.svg" alt="In a world of rented APIs, I build owned logic" width="100%" />
+</picture>
+
+<br/><br/>
+
+<sub>RAGHAW SHUKLA · KOLKATA, INDIA · B.TECH CSE (2024–2028)</sub>
 
 </div>

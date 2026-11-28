@@ -1,27 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="204" viewBox="0 0 560 204" role="img" aria-label="MailMind">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="214" viewBox="0 0 560 214" role="img" aria-label="MailMind">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f8f8fa"/>
+      <stop offset="0%" stop-color="#faf9f5"/>
+      <stop offset="100%" stop-color="#f1f0ea"/>
     </linearGradient>
-    <radialGradient id="sheen" cx="15%" cy="0%" r="75%">
-      <stop offset="0%" stop-color="#000000" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
   </defs>
 
-  <rect width="560" height="204" rx="18" fill="url(#bg)"/>
-  <rect width="560" height="204" rx="18" fill="url(#sheen)"/>
-  <rect x="0.75" y="0.75" width="558.5" height="202.5" rx="17.25" fill="none" stroke="#e4e4e7" stroke-width="1.2"/>
+  <rect width="560" height="214" rx="12" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="212.5" rx="11.25" fill="none" stroke="#d4d3ca" stroke-width="1.2"/>
+  <path d="M7 12H17 M12 7V17" stroke="#7a8275" stroke-width="1" opacity="0.7"/><path d="M543 12H553 M548 7V17" stroke="#7a8275" stroke-width="1" opacity="0.7"/><path d="M7 202H17 M12 197V207" stroke="#7a8275" stroke-width="1" opacity="0.7"/><path d="M543 202H553 M548 197V207" stroke="#7a8275" stroke-width="1" opacity="0.7"/>
 
-  <circle cx="34" cy="34" r="3.5" fill="#1d1d1f"/>
-  <text x="46" y="38" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2">LOCAL AI</text>
-  <text x="526" y="39" text-anchor="end" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">↗</text>
+  <text x="32" y="38" fill="#4d5e46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.4">[ 02 // LOCAL_NLP ]</text>
 
-  <text x="32" y="78" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, SF Pro Display, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.6">MailMind</text>
-  <text x="32" y="110" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5">Privacy-first email assistant for triaging,</text>
-  <text x="32" y="132" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5">prioritizing, and drafting replies locally.</text>
+  <!-- Minimal geometric glyph badge -->
+  <g transform="translate(492, 22)">
+    <rect width="40" height="40" rx="8" fill="#e8e7df" stroke="#d4d3ca"/>
+    <path d="M7 12 H33 V29 H7 Z M7 12 L20 22 L33 12" fill="none" stroke="#141412" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 
-  <line x1="32" y1="158" x2="528" y2="158" stroke="#e4e4e7"/>
-  <text x="32" y="180" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python · Local NLP · OAuth</text>
+  <text x="32" y="84" fill="#141412" font-family="Didot, 'Bodoni MT', 'Times New Roman', Georgia, serif" font-size="31" font-weight="400" letter-spacing="0.4">MailMind</text>
+  <text x="32" y="118" fill="#4a4f46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">Zero-storage email intelligence for priority</text>
+  <text x="32" y="138" fill="#4a4f46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">scoring, triage &amp; local quick-reply drafting.</text>
+
+  <line x1="32" y1="166" x2="528" y2="166" stroke="#e0dfd6"/>
+  <text x="32" y="188" fill="#6e756a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Python · Local NLP · OAuth</text>
+  <text x="528" y="188" text-anchor="end" fill="#4d5e46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">INSPECT ↗</text>
 </svg>

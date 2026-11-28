@@ -1,68 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Raghaw Shukla — Software built with craft and clarity">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Raghaw Shukla — I craft what others only talk about">
   <defs>
-    <linearGradient id="stageBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09090b"/>
-      <stop offset="55%" stop-color="#111114"/>
-      <stop offset="100%" stop-color="#09090b"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#111210"/>
     </linearGradient>
-    <radialGradient id="topStageLight" cx="50%" cy="0%" r="75%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    <radialGradient id="mist" cx="76%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#8fa882" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="crimsonSubtle" cx="84%" cy="55%" r="36%">
-      <stop offset="0%" stop-color="#e50914" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="headlineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#b4b4bc"/>
-    </linearGradient>
-    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#222228"/>
-      <stop offset="100%" stop-color="#131317"/>
-    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.045"/></feComponentTransfer>
+    </filter>
   </defs>
 
-  <rect width="1200" height="360" rx="24" fill="url(#stageBg)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#topStageLight)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#crimsonSubtle)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="23.25" fill="none" stroke="#27272a" stroke-width="1.5"/>
+  <rect width="1200" height="390" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="16" fill="url(#mist)"/>
+  <rect width="1200" height="390" rx="16" filter="url(#grain)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="15.25" fill="none" stroke="#262924" stroke-width="1.2"/>
+  <path d="M13 18H23 M18 13V23" stroke="#5e665a" stroke-width="1" opacity="0.7"/><path d="M1177 18H1187 M1182 13V23" stroke="#5e665a" stroke-width="1" opacity="0.7"/><path d="M13 372H23 M18 367V377" stroke="#5e665a" stroke-width="1" opacity="0.7"/><path d="M1177 372H1187 M1182 367V377" stroke="#5e665a" stroke-width="1" opacity="0.7"/>
 
-  <circle cx="64" cy="54" r="4" fill="#e50914"/>
-  <text x="78" y="58" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.4">Raghaw Shukla</text>
-  <text x="1136" y="58" text-anchor="end" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Kolkata, India</text>
+  <!-- Top telemetry header -->
+  <text x="56" y="54" fill="#6c7567" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2">[ RAGHAW_SHUKLA // PYRAGHAW ]</text>
+  <circle cx="932" cy="50" r="4" fill="#00ff41">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="944" y="54" fill="#6c7567" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">LOCAL_LOGIC: ENABLED · 12-18ms</text>
+  <line x1="56" y1="74" x2="1144" y2="74" stroke="#1d201c"/>
 
-  <text x="64" y="152" fill="url(#headlineGrad)" font-family="-apple-system, BlinkMacSystemFont, SF Pro Display, Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.2">Software built with</text>
-  <text x="64" y="218" fill="url(#headlineGrad)" font-family="-apple-system, BlinkMacSystemFont, SF Pro Display, Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.2">craft &amp; clarity.</text>
-  <text x="66" y="264" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="19">AI products, computer vision &amp; full-stack systems — from idea to production.</text>
+  <!-- Editorial Serif Hero -->
+  <text x="56" y="182" fill="#e3e3dc" font-family="Didot, 'Bodoni MT', 'Times New Roman', Georgia, serif" font-size="92" font-weight="400" letter-spacing="1">I CRAFT</text>
+  <text x="60" y="222" fill="#8fa882" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="500" letter-spacing="4.5">WHAT OTHERS ONLY TALK ABOUT.</text>
 
-  <g transform="translate(64, 296)" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">
-    <rect x="0" y="0" width="76" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
-    <text x="38" y="18" text-anchor="middle" fill="#a1a1aa">Python</text>
-    <rect x="86" y="0" width="66" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
-    <text x="119" y="18" text-anchor="middle" fill="#a1a1aa">Swift</text>
-    <rect x="162" y="0" width="96" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
-    <text x="210" y="18" text-anchor="middle" fill="#a1a1aa">TypeScript</text>
-    <rect x="268" y="0" width="128" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
-    <text x="332" y="18" text-anchor="middle" fill="#a1a1aa">Computer Vision</text>
-    <rect x="406" y="0" width="106" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
-    <text x="459" y="18" text-anchor="middle" fill="#a1a1aa">Applied AI</text>
-  </g>
+  <text x="60" y="272" fill="#a6aba2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">I build what others 'Prompt'. No wrappers. No shortcuts. Pure owned logic.</text>
+  <text x="60" y="296" fill="#6c7567" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">&gt; B.Tech CSE · Academy of Technology · Kolkata, WB</text>
 
-  <g transform="translate(835, 88)">
-    <rect x="34" y="0" width="268" height="178" rx="18" fill="#111115" stroke="#27272a"/>
-    <rect x="16" y="18" width="268" height="178" rx="18" fill="#16161b" stroke="#27272a"/>
-    <rect x="0" y="36" width="268" height="178" rx="18" fill="url(#glassCard)" stroke="#3f3f46" stroke-width="1.2"/>
+  <!-- Bottom architectural rule -->
+  <line x1="56" y1="330" x2="780" y2="330" stroke="#1d201c"/>
+  <text x="56" y="356" fill="#6c7567" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">PYTHON · ML · COMPUTER VISION · SWIFT · FULL-STACK SYSTEMS</text>
 
-    <circle cx="22" cy="58" r="4" fill="#71717a"/>
-    <circle cx="36" cy="58" r="4" fill="#71717a"/>
-    <circle cx="50" cy="58" r="4" fill="#71717a"/>
-
-    <rect x="22" y="84" width="44" height="3" rx="1.5" fill="#e50914"/>
-    <text x="22" y="114" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, SF Pro Display, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">@PyRaghaw</text>
-    <text x="22" y="138" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">20+ repositories shipped</text>
-
-    <line x1="22" y1="162" x2="246" y2="162" stroke="#222226"/>
-    <text x="22" y="186" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">AI · Vision · macOS · Web</text>
+  <!-- Right Geometric Astrolabe / Viewfinder Emblem -->
+  <g transform="translate(970, 212)" stroke="#5e665a" fill="none">
+    <rect x="-112" y="-112" width="224" height="224" stroke="#1d201c" stroke-width="1"/>
+    <circle r="88" stroke-width="1" stroke-dasharray="2 6" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="62" stroke="#8fa882" stroke-width="1.2" stroke-dasharray="90 30" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <polygon points="0,-42 36,22 -36,22" stroke="#e3e3dc" stroke-width="1.2" opacity="0.85"/>
+    <circle r="3.5" fill="#e3e3dc" stroke="none"/>
+    <line x1="-112" y1="0" x2="-74" y2="0" stroke="#1d201c"/>
+    <line x1="74" y1="0" x2="112" y2="0" stroke="#1d201c"/>
+    <text y="132" text-anchor="middle" fill="#6c7567" stroke="none" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="2">OWNED_LOGIC_ENGINE</text>
   </g>
 </svg>

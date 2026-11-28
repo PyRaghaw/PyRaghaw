@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates cohesive dark-glass Bento project cards in assets/cards/."""
+"""Generates Apple/Netflix-inspired matte dark Bento cards in assets/cards/."""
 
 from html import escape
 from pathlib import Path
@@ -9,97 +9,88 @@ OUT_DIR = Path(__file__).resolve().parent.parent / "assets" / "cards"
 CARDS = [
     {
         "file": "sentinel.svg",
-        "accent": "#22d3ee",
-        "tag": "MACOS SECURITY · SWIFT + PYTHON",
-        "title": "Sentinel (auto-lock)",
-        "line1": "Biometric presence auto-lock across all displays,",
-        "line2": "media auto-pause, Menu Bar OS & Ollama dossiers.",
-        "chips": ["Swift", "Apple Vision", "Ollama", "OpenCV"],
+        "dot": "#e50914",
+        "tag": "MACOS SECURITY",
+        "title": "Sentinel",
+        "line1": "Locks all displays when you leave your desk,",
+        "line2": "pauses media, and resumes the moment you return.",
+        "stack": "Swift · Apple Vision · Python · Ollama",
     },
     {
         "file": "mailmind.svg",
-        "accent": "#38bdf8",
-        "tag": "LOCAL NLP · PRIVACY-FIRST",
+        "dot": "#f5f5f7",
+        "tag": "LOCAL AI",
         "title": "MailMind",
-        "line1": "Privacy-first email triage assistant with smart",
-        "line2": "categorization, priority scoring & quick replies.",
-        "chips": ["Python", "Local NLP", "OAuth", "HTML/JS"],
+        "line1": "Privacy-first email assistant for triaging,",
+        "line2": "prioritizing, and drafting replies locally.",
+        "stack": "Python · Local NLP · OAuth",
     },
     {
         "file": "gestureos.svg",
-        "accent": "#818cf8",
-        "tag": "COMPUTER VISION · INTERACTION",
-        "title": "GestureOS & Hologram",
-        "line1": "Real-time hand landmark air-cursor control and",
-        "line2": "3D holographic interface driven by webcam.",
-        "chips": ["Python", "OpenCV", "MediaPipe", "CV"],
+        "dot": "#f5f5f7",
+        "tag": "COMPUTER VISION",
+        "title": "GestureOS",
+        "line1": "Real-time hand tracking that turns webcam",
+        "line2": "gestures into an effortless air cursor.",
+        "stack": "Python · OpenCV · MediaPipe",
     },
     {
         "file": "scholarconnect.svg",
-        "accent": "#34d399",
-        "tag": "OCR + SEMANTIC MATCHING",
+        "dot": "#f5f5f7",
+        "tag": "SEARCH & OCR",
         "title": "ScholarConnect",
-        "line1": "AI scholarship discovery and marksheet OCR",
-        "line2": "engine generating local exam study roadmaps.",
-        "chips": ["Flask", "Tesseract", "OpenCV", "OCR"],
+        "line1": "Reads academic marksheets via OCR to match",
+        "line2": "students with scholarships and study plans.",
+        "stack": "Flask · Tesseract · OpenCV",
     },
     {
         "file": "ragsystem.svg",
-        "accent": "#a78bfa",
-        "tag": "HYBRID RETRIEVAL · LLMS",
+        "dot": "#f5f5f7",
+        "tag": "RETRIEVAL",
         "title": "RAG System",
-        "line1": "Dense + sparse hybrid retrieval pipeline with",
-        "line2": "re-ranking engineered for dense technical docs.",
-        "chips": ["TypeScript", "Vector Search", "BM25", "RAG"],
+        "line1": "Hybrid dense and sparse retrieval with",
+        "line2": "re-ranking built for messy technical docs.",
+        "stack": "TypeScript · Vector Search · BM25",
     },
     {
         "file": "dischargebuddy.svg",
-        "accent": "#f472b6",
-        "tag": "HEALTHCARE AI · COMPANION",
-        "title": "Discharge Buddy (VANI)",
-        "line1": "Post-discharge patient assistant combining",
-        "line2": "prescription parsing, recovery & med tracking.",
-        "chips": ["TypeScript", "Voice AI", "OCR", "Full-Stack"],
+        "dot": "#e50914",
+        "tag": "HEALTHCARE",
+        "title": "Discharge Buddy",
+        "line1": "Post-discharge companion for patients with",
+        "line2": "prescription parsing and medication tracking.",
+        "stack": "TypeScript · Voice · OCR",
     },
 ]
 
 
 def render_card(c: dict) -> str:
-    accent = c["accent"]
-    chips_svg = []
-    cx = 28
-    for chip in c["chips"]:
-        w = max(56, len(chip) * 8 + 20)
-        chips_svg.append(
-            f'<rect x="{cx}" y="148" width="{w}" height="24" rx="6" fill="#0b1526" stroke="#1e293b"/>'
-            f'<text x="{cx + w/2}" y="164" text-anchor="middle" fill="#cbd5e1" '
-            f'font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">{escape(chip)}</text>'
-        )
-        cx += w + 8
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="560" height="196" viewBox="0 0 560 196" role="img" aria-label="{escape(c['title'])}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="560" height="204" viewBox="0 0 560 204" role="img" aria-label="{escape(c['title'])}">
   <defs>
-    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050b16"/>
-      <stop offset="100%" stop-color="#0a1426"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#0d0d10"/>
     </linearGradient>
-    <radialGradient id="glow" cx="90%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="{accent}" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#050b16" stop-opacity="0"/>
+    <radialGradient id="sheen" cx="15%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#141417" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="560" height="196" rx="16" fill="url(#cbg)" stroke="#1e3a5f" stroke-width="1.3"/>
-  <rect width="560" height="196" rx="16" fill="url(#glow)"/>
-  <rect x="28" y="1" width="120" height="2.5" rx="1.25" fill="{accent}"/>
 
-  <text x="28" y="34" fill="{accent}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">{escape(c['tag'])}</text>
-  <text x="532" y="36" text-anchor="end" fill="{accent}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700">↗</text>
+  <rect width="560" height="204" rx="18" fill="url(#bg)"/>
+  <rect width="560" height="204" rx="18" fill="url(#sheen)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="202.5" rx="17.25" fill="none" stroke="#27272a" stroke-width="1.2"/>
 
-  <text x="28" y="70" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="700">{escape(c['title'])}</text>
-  <text x="28" y="102" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">{escape(c['line1'])}</text>
-  <text x="28" y="124" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">{escape(c['line2'])}</text>
+  <circle cx="34" cy="34" r="3.5" fill="{c['dot']}"/>
+  <text x="46" y="38" fill="#86868b" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2">{escape(c['tag'])}</text>
+  <text x="526" y="39" text-anchor="end" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, sans-serif" font-size="16">↗</text>
 
-  {''.join(chips_svg)}
+  <text x="32" y="78" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, SF Pro Display, Segoe UI, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.6">{escape(c['title'])}</text>
+  <text x="32" y="110" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, sans-serif" font-size="14.5">{escape(c['line1'])}</text>
+  <text x="32" y="132" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, sans-serif" font-size="14.5">{escape(c['line2'])}</text>
+
+  <line x1="32" y1="158" x2="528" y2="158" stroke="#222226"/>
+  <text x="32" y="180" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, Segoe UI, sans-serif" font-size="12.5" font-weight="500">{escape(c['stack'])}</text>
 </svg>
 """
 
@@ -108,7 +99,7 @@ def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for c in CARDS:
         (OUT_DIR / c["file"]).write_text(render_card(c))
-    print(f"Generated {len(CARDS)} bento cards in {OUT_DIR}")
+    print(f"Generated {len(CARDS)} matte studio cards in {OUT_DIR}")
 
 
 if __name__ == "__main__":

@@ -1,84 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Raghaw Shukla — Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Raghaw Shukla — Software Engineer">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#131924"/>
+    <linearGradient id="stage" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#08080a"/>
+      <stop offset="100%" stop-color="#111114"/>
     </linearGradient>
-    <radialGradient id="aurora1" cx="82%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <radialGradient id="topKey" cx="50%" cy="-10%" r="85%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="aurora2" cx="62%" cy="88%" r="40%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <radialGradient id="cinemaRed" cx="50%" cy="115%" r="55%">
+      <stop offset="0%" stop-color="#e50914" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#2dd4bf"/>
+    <linearGradient id="titleMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5f5f7"/>
+      <stop offset="100%" stop-color="#a1a1a6"/>
+    </linearGradient>
+    <linearGradient id="rimArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="330" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="330" rx="18" fill="url(#aurora1)"/>
-  <rect width="1200" height="330" rx="18" fill="url(#aurora2)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="17.25" fill="none" stroke="#30363d" stroke-width="1.2"/>
+  <rect width="1200" height="380" rx="24" fill="url(#stage)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#topKey)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#cinemaRed)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="23.25" fill="none" stroke="#242429" stroke-width="1"/>
 
-  <!-- Left intro -->
-  <g transform="translate(56, 48)">
-    <rect x="0" y="0" width="198" height="26" rx="13" fill="#1f2630" stroke="#30363d"/>
-    <circle cx="16" cy="13" r="4" fill="#34d399">
-      <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <text x="28" y="17" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">@PyRaghaw · Kolkata</text>
-  </g>
+  <!-- Subtle titanium horizon arc -->
+  <path d="M120 330 Q600 248 1080 330" fill="none" stroke="url(#rimArc)" stroke-width="1.2"/>
 
-  <text x="56" y="144" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.8">Raghaw Shukla</text>
-  <text x="58" y="186" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400">Local-first AI tools, computer vision &amp; full-stack engineering.</text>
-
-  <rect x="58" y="212" width="160" height="3" rx="1.5" fill="url(#accentLine)"/>
-
-  <g transform="translate(56, 246)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
-    <rect x="0" y="0" width="76" height="28" rx="8" fill="#1f2630" stroke="#30363d"/>
-    <text x="38" y="18" text-anchor="middle" fill="#f0f6fc">Python</text>
-    <rect x="86" y="0" width="68" height="28" rx="8" fill="#1f2630" stroke="#30363d"/>
-    <text x="120" y="18" text-anchor="middle" fill="#f0f6fc">Swift</text>
-    <rect x="164" y="0" width="98" height="28" rx="8" fill="#1f2630" stroke="#30363d"/>
-    <text x="213" y="18" text-anchor="middle" fill="#f0f6fc">TypeScript</text>
-    <rect x="272" y="0" width="84" height="28" rx="8" fill="#1f2630" stroke="#30363d"/>
-    <text x="314" y="18" text-anchor="middle" fill="#f0f6fc">OpenCV</text>
-    <rect x="366" y="0" width="98" height="28" rx="8" fill="#1f2630" stroke="#30363d"/>
-    <text x="415" y="18" text-anchor="middle" fill="#f0f6fc">RAG / LLMs</text>
-  </g>
-
-  <!-- Right visual: clean pipeline architecture diagram -->
-  <g transform="translate(744, 52)">
-    <rect width="400" height="226" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
-    <circle cx="22" cy="22" r="4" fill="#ef4444" opacity="0.8"/>
-    <circle cx="36" cy="22" r="4" fill="#f59e0b" opacity="0.8"/>
-    <circle cx="50" cy="22" r="4" fill="#10b981" opacity="0.8"/>
-    <text x="378" y="26" text-anchor="end" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">architecture.flow</text>
-    <line x1="0" y1="42" x2="400" y2="42" stroke="#21262d"/>
-
-    <!-- Node flow -->
-    <rect x="24" y="64" width="104" height="52" rx="9" fill="#1f2630" stroke="#30363d"/>
-    <text x="76" y="86" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">INPUT</text>
-    <text x="76" y="104" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Vision / Text</text>
-
-    <path d="M128 90 H152" stroke="#818cf8" stroke-width="1.6" stroke-dasharray="4 3"/>
-
-    <rect x="152" y="64" width="104" height="52" rx="9" fill="#1f2630" stroke="#818cf8" stroke-opacity="0.7"/>
-    <text x="204" y="86" text-anchor="middle" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">ENGINE</text>
-    <text x="204" y="104" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">On-Device AI</text>
-
-    <path d="M256 90 H280" stroke="#2dd4bf" stroke-width="1.6" stroke-dasharray="4 3"/>
-
-    <rect x="280" y="64" width="96" height="52" rx="9" fill="#1f2630" stroke="#30363d"/>
-    <text x="328" y="86" text-anchor="middle" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">OUTPUT</text>
-    <text x="328" y="104" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Native App</text>
-
-    <!-- Bottom bar -->
-    <rect x="24" y="140" width="352" height="62" rx="10" fill="#11161d" stroke="#21262d"/>
-    <text x="40" y="164" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">focus  : macOS utilities · OCR · retrieval</text>
-    <text x="40" y="185" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">status : shipping daily on GitHub</text>
-  </g>
+  <!-- Pure centered Apple Keynote typography -->
+  <text x="600" y="96" text-anchor="middle" fill="#e50914" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3">PYRAGHAW · KOLKATA</text>
+  <text x="600" y="182" text-anchor="middle" fill="url(#titleMetal)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-2.6">Raghaw Shukla</text>
+  <text x="600" y="232" text-anchor="middle" fill="#a1a1a6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="-0.2">AI Systems, Computer Vision &amp; Native Software.</text>
+  <text x="600" y="274" text-anchor="middle" fill="#6e6e73" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="15">Python  ·  Swift  ·  TypeScript</text>
 </svg>

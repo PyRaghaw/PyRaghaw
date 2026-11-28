@@ -3,24 +3,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img src="./assets/banner-dark.svg" alt="Raghaw Shukla — Software Engineer" width="100%" />
+  <img src="./assets/banner-dark.svg" alt="Raghaw Shukla — AI Systems, Computer Vision &amp; Native Software" width="100%" />
 </picture>
 
 <br/><br/>
 
 <a href="https://raghawshukla.xyz"><b>Portfolio</b></a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://linkedin.com/in/raghaw-shukla-a49727326"><b>LinkedIn</b></a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="mailto:sraghaw911@gmail.com"><b>Email</b></a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/PyRaghaw"><b>GitHub</b></a>
+&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:sraghaw911@gmail.com"><b>sraghaw911@gmail.com</b></a>
 
 </div>
-
-<br/>
-
-Building practical software across **Python**, **Swift**, and **TypeScript** — mostly focused on on-device computer vision, local AI workflows, and macOS automation.
 
 <br/>
 
@@ -31,22 +25,14 @@ Building practical software across **Python**, **Swift**, and **TypeScript** —
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg" />
-  <img src="./assets/contributions-dark.svg" alt="Live GitHub Contribution Telemetry" width="100%" />
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-  <img src="./assets/stats-dark.svg" alt="GitHub Metrics and Top Languages" width="100%" />
+  <img src="./assets/contributions-dark.svg" alt="Contribution Telemetry" width="100%" />
 </picture>
 
 </div>
 
 <br/>
 
-## Now Building
+## Featured Release
 
 <div align="center">
 
@@ -54,7 +40,7 @@ Building practical software across **Python**, **Swift**, and **TypeScript** —
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/now-building-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/now-building-light.svg" />
-    <img src="./assets/now-building-dark.svg" alt="Now Building" width="100%" />
+    <img src="./assets/now-building-dark.svg" alt="Featured Release" width="100%" />
   </picture>
 </a>
 
@@ -62,7 +48,7 @@ Building practical software across **Python**, **Swift**, and **TypeScript** —
 
 <br/>
 
-## Selected Projects
+## Selected Work
 
 <div align="center">
 
@@ -78,17 +64,6 @@ Building practical software across **Python**, **Swift**, and **TypeScript** —
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/PyRaghaw/MailMind">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mailmind-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/mailmind-light.svg" />
-          <img src="./assets/cards/mailmind-dark.svg" alt="MailMind" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
       <a href="https://github.com/PyRaghaw/Gesture-Controlled-Cursor-and-Hologram">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/gestureos-dark.svg" />
@@ -97,17 +72,17 @@ Building practical software across **Python**, **Swift**, and **TypeScript** —
         </picture>
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/PyRaghaw/Scholar-Connect">
+      <a href="https://github.com/PyRaghaw/MailMind">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/scholarconnect-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/scholarconnect-light.svg" />
-          <img src="./assets/cards/scholarconnect-dark.svg" alt="ScholarConnect" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mailmind-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/mailmind-light.svg" />
+          <img src="./assets/cards/mailmind-dark.svg" alt="MailMind" width="100%" />
         </picture>
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <a href="https://github.com/PyRaghaw/rag_system">
         <picture>
@@ -117,42 +92,29 @@ Building practical software across **Python**, **Swift**, and **TypeScript** —
         </picture>
       </a>
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/PyRaghaw/Discharge-Buddy">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dischargebuddy-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/dischargebuddy-light.svg" />
-          <img src="./assets/cards/dischargebuddy-dark.svg" alt="Discharge Buddy" width="100%" />
-        </picture>
-      </a>
-    </td>
   </tr>
 </table>
 
 </div>
 
+### More Projects
+
+| Project | Focus | Stack |
+|:--|:--|:--|
+| **[ScholarConnect](https://github.com/PyRaghaw/Scholar-Connect)** | Scholarship matching with marksheet OCR & study planning | Flask · Tesseract · OpenCV |
+| **[Discharge Buddy](https://github.com/PyRaghaw/Discharge-Buddy)** | Post-discharge patient guidance & medication tracking | TypeScript · Voice · OCR |
+| **[Nutrition Counter](https://github.com/PyRaghaw/Nutrition-counter)** | Offline meal macro breakdown across 50+ Indian foods | Flask · NumPy |
+| **[Universal Video Downloader](https://github.com/PyRaghaw/Universal-video-downloader)** | Multi-platform video pipeline with automatic quality selection | Python · yt-dlp |
+
 <br/>
 
-## Recent Activity & Stack
+## Tech Stack
+
+- **AI & Vision:** Python, PyTorch, Ollama, Hugging Face, RAG, Apple Vision, OpenCV, MediaPipe, YOLOv8
+- **Systems & Web:** Swift, FastAPI, Flask, TypeScript, Node.js, React, Next.js, Flutter, PostgreSQL, Docker
+
+<br/>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/releases-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/releases-light.svg" />
-  <img src="./assets/releases-dark.svg" alt="Recent Pushes" width="100%" />
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-profile-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/system-profile-light.svg" />
-  <img src="./assets/system-profile-dark.svg" alt="Technical Stack" width="100%" />
-</picture>
-
-<br/><br/>
-
-<sub>Open to engineering collaborations · <a href="mailto:sraghaw911@gmail.com">sraghaw911@gmail.com</a> · <a href="https://raghawshukla.xyz">raghawshukla.xyz</a></sub>
-
+<sub>Built in Kolkata, India · <a href="mailto:sraghaw911@gmail.com">sraghaw911@gmail.com</a></sub>
 </div>

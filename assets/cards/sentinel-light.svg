@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="202" viewBox="0 0 560 202" role="img" aria-label="Sentinel (auto-lock)">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 560 280" role="img" aria-label="Sentinel">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f6f8fa"/>
+      <stop offset="0%" stop-color="#f5f5f7"/>
+      <stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
-    <radialGradient id="gl" cx="92%" cy="14%" r="48%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.16"/>
+    <radialGradient id="lensGlow" cx="78%" cy="68%" r="45%">
+      <stop offset="0%" stop-color="#e50914" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
   </defs>
+  <rect width="560" height="280" rx="22" fill="url(#bg)"/>
+  <rect width="560" height="280" rx="22" fill="url(#lensGlow)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="278.5" rx="21.25" fill="none" stroke="#e5e5ea" stroke-width="1"/>
 
-  <rect width="560" height="202" rx="14" fill="url(#bg)"/>
-  <rect width="560" height="202" rx="14" fill="url(#gl)"/>
-  <rect x="0.75" y="0.75" width="558.5" height="200.5" rx="13.25" fill="none" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="36" y="46" fill="#e50914" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">MACOS SECURITY</text>
+  <text x="36" y="90" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-1">Sentinel</text>
+  <text x="36" y="124" fill="#424245" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="15">Auto-locks all displays when you step away,</text>
+  <text x="36" y="146" fill="#424245" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="15">pauses media, and resumes on return.</text>
 
-  <g transform="translate(28, 24)">
-    <rect width="40" height="40" rx="10" fill="#eef2f6" stroke="#d0d7de"/>
-    <path d="M20 8 L32 13 V21 C32 28 26.5 33 20 35 C13.5 33 8 28 8 21 V13 Z" fill="none" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Minimalist MacBook + Iris silhouette -->
+  <g transform="translate(338, 138)" fill="none" stroke="#86868b" stroke-width="1.3">
+    <rect x="0" y="0" width="182" height="114" rx="10" fill="#ffffff" stroke="#e5e5ea"/>
+    <circle cx="91" cy="57" r="28" stroke="#424245" stroke-opacity="0.5"/>
+    <circle cx="91" cy="57" r="16" stroke="#e50914" stroke-opacity="0.85"/>
+    <circle cx="91" cy="57" r="5" fill="#e50914" stroke="none"/>
+    <line x1="-18" y1="118" x2="200" y2="118" stroke="#86868b" stroke-width="2" stroke-linecap="round"/>
   </g>
 
-  <text x="82" y="40" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">MACOS SECURITY</text>
-  <text x="82" y="64" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">Sentinel (auto-lock)</text>
-  <text x="530" y="48" text-anchor="end" fill="#6e7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">↗</text>
-
-  <text x="28" y="106" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Native multi-display lock on seat departure,</text>
-  <text x="28" y="128" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">media auto-pause/resume &amp; local vision alerts.</text>
-
-  <line x1="28" y1="154" x2="532" y2="154" stroke="#e5e9f0"/>
-  <text x="28" y="178" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Swift · Apple Vision · Python · Ollama</text>
+  <text x="36" y="246" fill="#86868b" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="13">Swift · Apple Vision · Ollama</text>
 </svg>

@@ -1,35 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Raghaw Shukla - AI Systems and Full-Stack Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#081224"/>
+      <stop offset="100%" stop-color="#040814"/>
+    </linearGradient>
+    <radialGradient id="nebula1" cx="78%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula2" cx="18%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect width="1200" height="380" rx="24"/>
+    </clipPath>
+  </defs>
 
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B12"/><stop offset=".55" stop-color="#101A2B"/><stop offset="1" stop-color="#080B12"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#3979C9" stop-opacity=".34"/><stop offset="1" stop-color="#3979C9" stop-opacity="0"/></radialGradient>
-  <linearGradient id="line" x1="0" x2="1"><stop stop-color="#5DA9FF" stop-opacity="0"/><stop offset=".5" stop-color="#78B7FF" stop-opacity=".8"/><stop offset="1" stop-color="#5DA9FF" stop-opacity="0"/></linearGradient>
-  <filter id="blur"><feGaussianBlur stdDeviation="35"/></filter>
-</defs>
-<rect width="1200" height="420" rx="28" fill="url(#bg)"/>
-<circle cx="940" cy="95" r="240" fill="url(#glow)" filter="url(#blur)"/>
-<path d="M0 325 C220 260 340 390 560 315 S930 235 1200 295" fill="none" stroke="#263C5A" stroke-width="1"/>
-<path d="M0 345 C240 280 360 405 590 330 S930 250 1200 310" fill="none" stroke="url(#line)" stroke-width="1.5"/>
-<g opacity=".5" stroke="#5B7394" fill="none">
- <path d="M850 0V420M930 0V420M1010 0V420M1090 0V420"/>
- <path d="M760 80H1200M760 160H1200M760 240H1200M760 320H1200"/>
-</g>
-<g transform="translate(68 55)">
- <rect width="1064" height="310" rx="18" fill="#0B111D" fill-opacity=".56" stroke="#40536D" stroke-opacity=".65"/>
- <circle cx="28" cy="26" r="5" fill="#FF6259"/><circle cx="47" cy="26" r="5" fill="#F5BD4F"/><circle cx="66" cy="26" r="5" fill="#35C76F"/>
- <text x="532" y="30" fill="#91A4BD" font-family="SF Pro Display, Inter, Arial" font-size="12" text-anchor="middle" letter-spacing="2">ABOUT THIS MAC  /  RAGHAW OS</text>
- <text x="56" y="112" fill="#8EA9C9" font-family="SF Mono, Menlo, monospace" font-size="13" letter-spacing="3">INDEPENDENT BUILDER · KOLKATA, INDIA</text>
- <text x="52" y="183" fill="#F3F7FC" font-family="SF Pro Display, Inter, Arial" font-size="66" font-weight="700" letter-spacing="-2">Raghaw Shukla</text>
- <text x="56" y="225" fill="#B8C7D9" font-family="SF Pro Display, Inter, Arial" font-size="22">I build across AI, automation, vision &amp; full-stack.</text>
- <path d="M56 253H480" stroke="#3B536F"/>
- <text x="56" y="282" fill="#79B8FF" font-family="SF Mono, Menlo, monospace" font-size="13">IDEA → SYSTEM → PRODUCT</text>
- <g transform="translate(770 83)">
-   <circle cx="95" cy="78" r="68" fill="#152945" stroke="#4E83BD" stroke-width="1.5"/>
-   <circle cx="95" cy="78" r="53" fill="none" stroke="#4D77A6" stroke-dasharray="3 7"/>
-   <path d="M95 26 L108 64 L148 78 L108 92 L95 130 L82 92 L42 78 L82 64Z" fill="#78B8FF" fill-opacity=".9"/>
-   <circle cx="95" cy="78" r="9" fill="#F4F8FF"/>
-   <text x="95" y="177" fill="#AFC3DD" text-anchor="middle" font-family="SF Mono, Menlo, monospace" font-size="10" letter-spacing="2">BUILD / SHIP / REPEAT</text>
- </g>
-</g>
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#nebula1)"/>
+    <rect width="1200" height="380" fill="url(#nebula2)"/>
 
+    <!-- Subtle tactical grid -->
+    <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+      <path d="M0 76H1200 M0 152H1200 M0 228H1200 M0 304H1200"/>
+      <path d="M150 0V380 M300 0V380 M450 0V380 M600 0V380 M750 0V380 M900 0V380 M1050 0V380"/>
+    </g>
+
+    <!-- Animated ambient scan beam -->
+    <rect x="0" y="-80" width="1200" height="80" fill="url(#scanGrad)">
+      <animate attributeName="y" from="-80" to="380" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Outer glass border -->
+    <rect x="1" y="1" width="1198" height="378" rx="23" fill="none" stroke="#1e3a5f" stroke-opacity="0.75" stroke-width="1.5"/>
+
+    <!-- Top status strip -->
+    <g transform="translate(56, 46)">
+      <rect x="0" y="0" width="286" height="28" rx="14" fill="#0b1526" stroke="#1e3a5f"/>
+      <circle cx="18" cy="14" r="4.5" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="18" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6">SYSTEMS ONLINE · KOLKATA, IN</text>
+    </g>
+
+    <text x="1144" y="64" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">NODE // PYRAGHAW.CORE</text>
+
+    <!-- Main typography -->
+    <text x="56" y="156" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">Raghaw Shukla</text>
+    <text x="58" y="198" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="500">AI Systems · Computer Vision · Full-Stack Engineering</text>
+
+    <rect x="58" y="222" width="460" height="2" fill="url(#accentBar)"/>
+
+    <!-- Terminal command line -->
+    <g transform="translate(58, 256)">
+      <rect x="0" y="0" width="540" height="44" rx="10" fill="#060c18" stroke="#1e293b"/>
+      <text x="18" y="27" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">&gt;_</text>
+      <text x="44" y="27" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">turning first-principles ideas into shipped software</text>
+      <rect x="498" y="14" width="8" height="16" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Footer telemetry -->
+    <text x="58" y="340" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.5">PYTHON · SWIFT · TYPESCRIPT · OPENCV · LLMS · RAG</text>
+
+    <!-- Animated orbital core on right -->
+    <g transform="translate(975, 195)">
+      <circle r="112" fill="#071121" fill-opacity="0.7" stroke="#1e3a5f" stroke-width="1"/>
+      <circle r="94" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="10 8" opacity="0.55">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="72" fill="none" stroke="#818cf8" stroke-width="2" stroke-dasharray="48 22 14 22" opacity="0.8">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="48" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="80 120" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="18" fill="#0ea5e9" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.5"/>
+      <circle r="6" fill="#e0f2fe">
+        <animate attributeName="r" values="5;7.5;5" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text y="136" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2">IDEA → SYSTEM → SHIP</text>
+    </g>
+  </g>
 </svg>

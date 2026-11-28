@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 80 80">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#638FC4"/><stop offset="1" stop-color="#17283F"/></linearGradient></defs>
-<rect x="2" y="2" width="76" height="76" rx="19" fill="#101A29" stroke="#526985"/>
-<rect x="8" y="8" width="64" height="64" rx="15" fill="url(#g)" fill-opacity=".25"/>
-<path d="M16 20h48v48H16z" fill="none" stroke="#638FC4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="40" y="57" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#F1F6FC">RAG</text>
-</svg>

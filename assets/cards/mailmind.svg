@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="196" viewBox="0 0 560 196" role="img" aria-label="MailMind">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b16"/>
+      <stop offset="100%" stop-color="#0a1426"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="90%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050b16" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="560" height="196" rx="16" fill="url(#cbg)" stroke="#1e3a5f" stroke-width="1.3"/>
+  <rect width="560" height="196" rx="16" fill="url(#glow)"/>
+  <rect x="28" y="1" width="120" height="2.5" rx="1.25" fill="#38bdf8"/>
+
+  <text x="28" y="34" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">LOCAL NLP · PRIVACY-FIRST</text>
+  <text x="532" y="36" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700">↗</text>
+
+  <text x="28" y="70" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="700">MailMind</text>
+  <text x="28" y="102" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">Privacy-first email triage assistant with smart</text>
+  <text x="28" y="124" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">categorization, priority scoring &amp; quick replies.</text>
+
+  <rect x="28" y="148" width="68" height="24" rx="6" fill="#0b1526" stroke="#1e293b"/><text x="62.0" y="164" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Python</text><rect x="104" y="148" width="92" height="24" rx="6" fill="#0b1526" stroke="#1e293b"/><text x="150.0" y="164" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Local NLP</text><rect x="204" y="148" width="60" height="24" rx="6" fill="#0b1526" stroke="#1e293b"/><text x="234.0" y="164" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">OAuth</text><rect x="272" y="148" width="76" height="24" rx="6" fill="#0b1526" stroke="#1e293b"/><text x="310.0" y="164" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">HTML/JS</text>
+</svg>

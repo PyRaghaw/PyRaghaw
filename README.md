@@ -16,6 +16,34 @@
 
 <br/>
 
+## Activity
+
+<div align="center">
+
+<img src="./assets/contributions.svg" alt="Live GitHub Contribution Activity for PyRaghaw" width="100%" />
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=PyRaghaw&show_icons=true&include_all_commits=true&count_private=true&bg_color=111114&border_color=27272a&border_radius=16&title_color=f5f5f7&icon_color=e50914&text_color=a1a1aa&ring_color=e50914" alt="Raghaw's GitHub Stats" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://streak-stats.demolab.com?user=PyRaghaw&background=111114&border=27272a&border_radius=16&stroke=222226&ring=e50914&fire=e50914&currStreakLabel=f5f5f7&sideLabels=a1a1aa&dates=71717a&currStreakNum=f5f5f7&sideNums=f5f5f7" alt="Raghaw's GitHub Streak" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PyRaghaw&layout=compact&langs_count=8&bg_color=111114&border_color=27272a&border_radius=16&title_color=f5f5f7&text_color=a1a1aa" alt="Top Languages" width="58%" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
 ## Selected Work
 
 <div align="center">
